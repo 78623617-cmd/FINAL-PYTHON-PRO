@@ -1,0 +1,161 @@
+import discord
+from discord.ext import commands
+
+intents = discord.Intents.default()
+intents.message_content = True
+
+bot = commands.Bot(command_prefix='!', intents=intents)
+
+@bot.event
+async def on_ready():
+    print(f'We have logged in as {bot.user}')
+
+
+
+
+@bot.command()
+async def hello(ctx):
+    await ctx.send(f'Hola, soy un bot {bot.user}! también te doy recomendaciones y respuestas del tema del cambio climatico además no olvides poner -->! al inicio al igual que poner _ como separacion(solo se responden 15 preguntas)')
+
+
+
+
+@bot.command()
+async def que_es_el_cambio_climatico(ctx):
+    await ctx.send("El cambio climático es cuando el clima de la Tierra cambia por mucho tiempo, sobre todo porque el planeta se está calentando.")
+
+
+
+
+@bot.command()
+async def en_que_afecta_el_cambio_climatico(ctx):
+    await ctx.send("El cambio climático es un cambio en el clima de la Tierra que aumenta la temperatura 🌡️, altera las lluvias y provoca sequías e inundaciones, afectando el agua, los alimentos y la vida diaria, incluso en Perú 🌍.")
+
+
+
+
+@bot.command()
+async def por_que_ocurre(ctx):
+    await ctx.send("Por la contaminación 🏭 y actividades humanas 👨‍👩‍👧‍👦.")
+
+
+
+
+@bot.command()
+async def que_lo_causa_principalmente(ctx):
+    await ctx.send("La quema de combustibles 🔥 como petróleo y carbón.")
+
+
+
+@bot.command()
+async def es_peligroso(ctx):
+    await ctx.send("Sí, afecta al planeta 🌍 y a las personas 😷")
+
+
+
+
+@bot.command()
+async def nos_afecta_a_todos(ctx):
+    await ctx.send("Sí, en todo el mundo 🌎")
+
+
+
+
+@bot.command()
+async def que_pasa_con_la_temperatura(ctx):
+    await ctx.send("Aumenta 🌡️ (calentamiento global).")
+
+
+
+
+@bot.command()
+async def como_afecta_al_agua(ctx):
+    await ctx.send("Puede haber sequías 💧 o inundaciones 🌊.")
+
+
+
+
+@bot.command()
+async def afecta_a_los_animales(ctx):
+    await ctx.send("Sí, pierden su hábitat 🐾.")
+
+
+
+
+@bot.command()
+async def afecta_la_comida(ctx):
+    await ctx.send("Sí, reduce los cultivos 🍎")
+
+
+
+
+@bot.command()
+async def se_puede_evitar(ctx):
+    await ctx.send("Sí, reduciendo la contaminación ♻️")
+
+
+
+
+@bot.command()
+async def que_son_los_gases_de_efecto_invernadero(ctx):
+    await ctx.send("Gases que atrapan el calor 🌡️.")
+
+
+
+
+@bot.command()
+async def que_podemos_hacer(ctx):
+    await ctx.send("Ahorrar energía 💡 y reciclar ♻️.")
+
+
+
+
+@bot.command()
+async def recomendacion1(ctx):
+    await ctx.send("Apagar luces y aparatos💡 que no uses, Separar la basura y reutilizar♻️,Cuidar el agua 💧y no desperdiciarla tambien Evitar bolsas y botellas🛍️ de un solo uso.")
+
+
+
+
+@bot.command()
+async def recomendacion2(ctx):
+    await ctx.send("Plantar árboles 🌱 Ayudan a limpiar el aire , Usar transporte sostenible 🚲Caminar, bici o transporte público , No contaminar 🚯No tirar basura en calles o ríos y Ahorrar papel 📄Usar solo lo necesario.")
+
+
+
+
+@bot.command()
+async def recomendacion3(ctx):
+    await ctx.send("visita esto sitios web para más información:1. www.un.org/es/climatechange  2.climate.esa.int/es/   3.www.globalforestwatch.org")
+
+
+@bot.command()
+async def que_debo_hacer_por_ahora(ctx):
+    await ctx.send("debes de evitar botar y usar botellas , plasticos y otros tipos de basura:´RECUERDA TU PUEDES SER UN GRAN CAMBIO PARA EL PLANETA´ ")
+
+
+@bot.command()
+async def eco(ctx):
+    embed = discord.Embed(
+        title="🌱 Ekophaera-Bot",
+        description="¡Hola! Soy un bot que da información sobre el cuidado del medio ambiente.\n\nCuida nuestro planeta 💚",
+        color=0x00ff00
+    )
+
+    # Imagen grande
+    embed.set_image(url="https://i.imgur.com/ZGPxFN2.jpg")
+
+    # Imagen pequeña al costado
+    embed.set_thumbnail(url="https://i.imgur.com/ZGPxFN2.jpg")
+
+    await ctx.send(embed=embed)
+
+
+
+
+
+
+
+
+
+bot.run("")
